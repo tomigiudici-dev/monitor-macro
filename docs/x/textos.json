@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-26T02:26:26Z",
+ "generado": "2026-12-05T02:04:31Z",
  "items": [
   {
    "id": "inflacion",
@@ -39,7 +39,7 @@
    "titulo": "Dinero y crédito a octubre de 2026",
    "imagen": "img/dinero.png",
    "alt": "Gráfico de líneas de préstamos, depósitos, M2 y base monetaria en términos reales hasta octubre de 2026.",
-   "texto": "Préstamos al sector privado en octubre de 2026: +1,6% en doce meses, descontada la inflación. Depósitos: −0,9%; M2: −8,9%. Reservas a fin de octubre de 2026: US$ 48.565 millones.\n\nFuente: BCRA e INDEC\nhttps://tomigiudici-dev.github.io/monitor-macro"
+   "texto": "Préstamos al sector privado en octubre de 2026: +1,7% en doce meses, descontada la inflación. Depósitos: −0,9%; M2: −8,9%. Reservas a fin de noviembre de 2026: US$ 47.434 millones.\n\nFuente: BCRA e INDEC\nhttps://tomigiudici-dev.github.io/monitor-macro"
   }
  ]
 }
