@@ -1,13 +1,13 @@
 {
- "generado": "2026-12-05T02:04:31Z",
+ "generado": "2026-12-16T08:59:21Z",
  "items": [
   {
    "id": "inflacion",
    "serie": "ipc",
-   "titulo": "Inflación de octubre de 2026",
+   "titulo": "Inflación de noviembre de 2026",
    "imagen": "img/inflacion.png",
-   "alt": "Gráfico de barras de la inflación mensual. Octubre de 2026: 2,2%.",
-   "texto": "Inflación de octubre de 2026: 2,2% mensual (+0,3 p.p. contra septiembre) y 33,1% interanual.\n\nFuente: INDEC\nhttps://tomigiudici-dev.github.io/monitor-macro"
+   "alt": "Gráfico de barras de la inflación mensual. Noviembre de 2026: 1,5%.",
+   "texto": "Inflación de noviembre de 2026: 1,5% mensual (−0,7 p.p. contra octubre) y 31,9% interanual.\n\nFuente: INDEC\nhttps://tomigiudici-dev.github.io/monitor-macro"
   },
   {
    "id": "salario_real",
@@ -36,10 +36,10 @@
   {
    "id": "dinero",
    "serie": "dinero",
-   "titulo": "Dinero y crédito a octubre de 2026",
+   "titulo": "Dinero y crédito a noviembre de 2026",
    "imagen": "img/dinero.png",
-   "alt": "Gráfico de líneas de préstamos, depósitos, M2 y base monetaria en términos reales hasta octubre de 2026.",
-   "texto": "Préstamos al sector privado en octubre de 2026: +1,7% en doce meses, descontada la inflación. Depósitos: −0,9%; M2: −8,9%. Reservas a fin de noviembre de 2026: US$ 47.434 millones.\n\nFuente: BCRA e INDEC\nhttps://tomigiudici-dev.github.io/monitor-macro"
+   "alt": "Gráfico de líneas de préstamos, depósitos, M2 y base monetaria en términos reales hasta noviembre de 2026.",
+   "texto": "Préstamos al sector privado en noviembre de 2026: +4,4% en doce meses, descontada la inflación. Depósitos: +2,2%; M2: −4,6%. Reservas a fin de noviembre de 2026: US$ 47.434 millones.\n\nFuente: BCRA e INDEC\nhttps://tomigiudici-dev.github.io/monitor-macro"
   }
  ]
 }
