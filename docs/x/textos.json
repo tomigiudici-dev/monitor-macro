@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T08:59:21Z",
+ "generado": "2026-12-17T01:02:58Z",
  "items": [
   {
    "id": "inflacion",
@@ -12,10 +12,10 @@
   {
    "id": "salario_real",
    "serie": "salarios",
-   "titulo": "Salario real de septiembre de 2026",
+   "titulo": "Salario real de octubre de 2026",
    "imagen": "img/salario_real.png",
-   "alt": "Gráfico de líneas del salario real por sector hasta septiembre de 2026.",
-   "texto": "Salario real en septiembre de 2026: +0,7% en doce meses y −0,7% contra agosto. Índice de salarios del INDEC descontada la inflación.\n\nFuente: INDEC\nhttps://tomigiudici-dev.github.io/monitor-macro"
+   "alt": "Gráfico de líneas del salario real por sector hasta octubre de 2026.",
+   "texto": "Salario real en octubre de 2026: −0,0% en doce meses y −0,6% contra septiembre. Índice de salarios del INDEC descontada la inflación.\n\nFuente: INDEC\nhttps://tomigiudici-dev.github.io/monitor-macro"
   },
   {
    "id": "actividad",
